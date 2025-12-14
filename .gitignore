@@ -1,0 +1,15 @@
+# build artifacts
+*.o
+*.ko
+*.mod.c
+*.symvers
+modules.order
+*.cmd
+*.order
+*.tmp
+*.mod
+*.mod.o
+*.mod.d
+
+# інше сміття
+.*.swp
